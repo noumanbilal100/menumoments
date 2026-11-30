@@ -147,4 +147,11 @@ export const INDEX_BOOST = new Set<string>([
   'discover-the-best-deals-on-twin-peaks-menu-ultimate-guide-to-dishes-drinks-and-prices',
   'is-a-coffee-maker-worth-it',
   'microwave-wattage-explained',
+  'best-kitchen-scale',
+  'best-measuring-cups-and-spoons',
+  'best-butter-dish-and-butter-crock',
+  'how-many-tablespoons-in-a-cup',
+  'how-many-ounces-in-a-cup',
+  'how-many-teaspoons-in-a-tablespoon',
+  'how-many-cups-in-a-quart',
 ]);
