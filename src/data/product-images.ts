@@ -118,4 +118,7 @@ export const PRODUCT_IMAGES: Record<string, string> = {
   B00EZI26GO: 'https://m.media-amazon.com/images/I/71nMXO0VJAL._AC_SL1500_.jpg', // Hamilton Beach Set and Forget 6 Qt
   B0196B3OJ2: 'https://m.media-amazon.com/images/I/919k05Yj77L._AC_SL1500_.jpg', // Crock-Pot 8 Qt Manual SCV800-S
   B00FLYWNYQ: 'https://m.media-amazon.com/images/I/71Z401LjFFL._AC_SL1500_.jpg', // Instant Pot Duo 6 Qt
+  B0076NOGPY: 'https://m.media-amazon.com/images/I/91Btkn2snCL._AC_SL1500_.jpg', // Le Creuset Signature Round Dutch Oven 5.5 Qt
+  B0B6H9JF8N: 'https://m.media-amazon.com/images/I/81wYtiwrTAL._AC_SL1500_.jpg', // Reynolds Kitchens Slow Cooker Liners Regular
+  B09QQPPN4P: 'https://m.media-amazon.com/images/I/61DnQecvLFL._AC_SL1500_.jpg', // Ankarsrum Original Stand Mixer AKM6230
 };
