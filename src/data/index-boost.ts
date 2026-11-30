@@ -154,4 +154,11 @@ export const INDEX_BOOST = new Set<string>([
   'how-many-ounces-in-a-cup',
   'how-many-teaspoons-in-a-tablespoon',
   'how-many-cups-in-a-quart',
+  'best-air-fryer-toaster-oven',
+  'best-small-air-fryer',
+  'best-large-air-fryer',
+  'best-air-fryer-liners',
+  'can-you-put-parchment-paper-in-an-air-fryer',
+  'how-to-clean-an-air-fryer',
+  'can-you-put-glass-in-an-air-fryer',
 ]);
