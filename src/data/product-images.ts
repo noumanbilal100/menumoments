@@ -76,4 +76,46 @@ export const PRODUCT_IMAGES: Record<string, string> = {
   B0113UZJE2: 'https://m.media-amazon.com/images/I/91YrLTBnMcL._AC_SL1500_.jpg', // Etekcity EK6015 Food Kitchen Scale
   B09QFWXSD8: 'https://m.media-amazon.com/images/I/81aBZ+-a9yL._AC_SL1500_.jpg', // Greater Goods 22 lb Food Scale
   B08CD1M7DT: 'https://m.media-amazon.com/images/I/711H4a2GRJL._AC_SL1500_.jpg', // Etekcity Nutrition Smart Scale ESN90
+  B01DI9KGWQ: 'https://m.media-amazon.com/images/I/71ALuytELEL._AC_SL1500_.jpg', // OXO Good Grips 8-Piece Measuring Cups and Spoons
+  B06W5FQJQX: 'https://m.media-amazon.com/images/I/71kkIobwoeL._AC_SL1500_.jpg', // KPKitchen 16-Piece Measuring Set
+  B00M2J7PCI: 'https://m.media-amazon.com/images/I/71ygLu2o0OL._AC_SL1500_.jpg', // Pyrex 3-Piece Glass Measuring Cups
+  B07T45JR55: 'https://m.media-amazon.com/images/I/81nt8-W-IZL._AC_SL1500_.jpg', // Spring Chef Magnetic Measuring Spoons
+  B00L9X6M6I: 'https://m.media-amazon.com/images/I/61LW7pQZMUL._AC_SL1500_.jpg', // OXO Good Grips Butter Dish
+  B001KAELCW: 'https://m.media-amazon.com/images/I/61-eHZaOUaL._AC_SL1500_.jpg', // Butter Bell Original Crock
+  B007JF8ULA: 'https://m.media-amazon.com/images/I/611kZj5sSqL._AC_SL1500_.jpg', // Le Creuset Stoneware Butter Crock
+  B01MRHR860: 'https://m.media-amazon.com/images/I/51E1AGcz+YL._AC_SL1500_.jpg', // OXO Wide Butter and Cream Cheese Dish
+  B073WR4W91: 'https://m.media-amazon.com/images/I/61-7y9THMGL._AC_SL1500_.jpg', // Sweese Porcelain Butter Keeper
+  B01N5UPTZS: 'https://m.media-amazon.com/images/I/718ih5tMKnL._AC_SL1500_.jpg', // Breville Smart Oven Air Fryer Pro
+  B08BXX69K4: 'https://m.media-amazon.com/images/I/81Mhmz7WZmL._AC_SL1500_.jpg', // Ninja Foodi XL Pro Air Fry Oven DT201
+  B09HSWBTN4: 'https://m.media-amazon.com/images/I/81Ogw0m4mHL._AC_SL1500_.jpg', // Cuisinart TOA-70 Air Fryer Toaster Oven
+  B07SCGY2H6: 'https://m.media-amazon.com/images/I/81iQGSa1M4L._AC_SL1500_.jpg', // Ninja SP101 Flip Air Fry Oven
+  B08YS2ZZ97: 'https://m.media-amazon.com/images/I/61iHy9-sYmL._AC_SL1500_.jpg', // Instant Vortex Mini 2 Qt
+  B09NZQ7X1Q: 'https://m.media-amazon.com/images/I/71WsBzz7exL._AC_SL1500_.jpg', // Chefman TurboFry 2 Qt
+  B0B15Q3HCQ: 'https://m.media-amazon.com/images/I/61FrvAw250L._AC_SL1500_.jpg', // Ninja Foodi DZ550 10 Qt
+  B089TQWJKK: 'https://m.media-amazon.com/images/I/719pq1kY8VL._AC_SL1500_.jpg', // Ninja Foodi DZ201 8 Qt
+  B0BB28R1FF: 'https://m.media-amazon.com/images/I/81d5snPtvFL._AC_SL1500_.jpg', // Katbite Round Air Fryer Liners
+  B094D7XWR3: 'https://m.media-amazon.com/images/I/61WMQZ1fRoL._AC_SL1500_.jpg', // Katbite Square Air Fryer Liners
+  B0B49MRM5M: 'https://m.media-amazon.com/images/I/61bZX+xGxyL._AC_SL1500_.jpg', // Armrouns Silicone Air Fryer Liners
+  B096KHZS2W: 'https://m.media-amazon.com/images/I/71ABqRUVdfL._AC_SL1500_.jpg', // Perforated Silicone Air Fryer Mats
+  B0DK7C1B6Q: 'https://m.media-amazon.com/images/I/71BOgEnOrxL._AC_SL1500_.jpg', // Air Fryer Oven Liners Ninja SP101 Cuisinart TOA-70
+  B00F2QFX5O: 'https://m.media-amazon.com/images/I/71g1KTEkNDL._AC_SL1500_.jpg', // GE JVM3160RFSS Over-the-Range Microwave
+  B0BZ3JNVVQ: 'https://m.media-amazon.com/images/I/715Hm3rKD4L._AC_SL1500_.jpg', // Midea 1.7 Cu Ft Over-the-Range Microwave
+  B0877RL5CG: 'https://m.media-amazon.com/images/I/71JraMSiljL._AC_SL1500_.jpg', // Galanz SpeedWave OTR Convection Microwave
+  B08QYSDJ59: 'https://m.media-amazon.com/images/I/614LMiNcoWL._AC_SL1500_.jpg', // Galanz GLOMJA17S2B-10 OTR Microwave
+  B08G4Q5196: 'https://m.media-amazon.com/images/I/71P5SH4WPWL._AC_SL1500_.jpg', // Toshiba ML2-EC10SA Air Fryer Combo
+  B085SV35MT: 'https://m.media-amazon.com/images/I/61B+-+rvUzL._AC_SL1500_.jpg', // Panasonic HomeChef NN-CD87KS
+  B089WBK1S8: 'https://m.media-amazon.com/images/I/81ALJWGo+xL._AC_SL1500_.jpg', // Toshiba ML-EC42P 4-in-1
+  B08LGPJBJT: 'https://m.media-amazon.com/images/I/71bH6D8eJGL._AC_SL1500_.jpg', // Cuisinart AMW-60
+  B016ULWZ0A: 'https://m.media-amazon.com/images/I/71DHokvelJL._AC_SL1500_.jpg', // Pyrex Simply Store Glass Containers
+  B08B7MYPKS: 'https://m.media-amazon.com/images/I/81pEEWhCaiL._AC_SL1500_.jpg', // Rubbermaid Brilliance Glass
+  B07X5YFC8J: 'https://m.media-amazon.com/images/I/71lA9qBcRlL._AC_SL1500_.jpg', // Rubbermaid Brilliance Plastic 1.3 Cup
+  B07GTC4NCV: 'https://m.media-amazon.com/images/I/71XMdFy300L._AC_SL1500_.jpg', // Tovolo Collapsible Microwave Cover
+  B005GQXSDY: 'https://m.media-amazon.com/images/I/61R5YTMtBtL._AC_SL1500_.jpg', // Staub 5.5 Qt Round Cocotte
+  B0GV54RV18: 'https://m.media-amazon.com/images/I/51FNc1n0H5L._AC_SL1500_.jpg', // Lodge Essential Enamel Dutch Oven 6 Qt
+  B073Q9K2H3: 'https://m.media-amazon.com/images/I/61dodZu9SpL._AC_SL1500_.jpg', // Amazon Basics Enameled Dutch Oven 6 Qt
+  B00063RWYI: 'https://m.media-amazon.com/images/I/71ymbUO+TyL._AC_SL1500_.jpg', // Lodge Cast Iron Dutch Oven 5 Qt
+  B097F4QKVY: 'https://m.media-amazon.com/images/I/61T3OnQfLQL._AC_SL1500_.jpg', // Crock-Pot 7 Qt Programmable
+  B00EZI26GO: 'https://m.media-amazon.com/images/I/71nMXO0VJAL._AC_SL1500_.jpg', // Hamilton Beach Set and Forget 6 Qt
+  B0196B3OJ2: 'https://m.media-amazon.com/images/I/919k05Yj77L._AC_SL1500_.jpg', // Crock-Pot 8 Qt Manual SCV800-S
+  B00FLYWNYQ: 'https://m.media-amazon.com/images/I/71Z401LjFFL._AC_SL1500_.jpg', // Instant Pot Duo 6 Qt
 };
