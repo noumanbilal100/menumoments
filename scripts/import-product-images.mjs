@@ -18,7 +18,8 @@ const text = fs.readFileSync(input, 'utf8');
 const found = [];
 for (const line of text.split(/\r?\n/)) {
   const asin = (line.match(/\b(B0[A-Z0-9]{8})\b/) || [])[1];
-  const id = (line.match(/m\.media-amazon\.com\/images\/I\/([A-Za-z0-9+%\-]+)\./) || [])[1];
+  // Also accepts the longer form Amazon sometimes serves: /images/W/<experiment>/images/I/<id>.
+  const id = (line.match(/m\.media-amazon\.com\/images\/(?:W\/[^/\s]+\/images\/)?I\/([A-Za-z0-9+%\-]+)\./) || [])[1];
   if (asin && id) found.push({ asin, url: `https://m.media-amazon.com/images/I/${decodeURIComponent(id)}._AC_SL1500_.jpg`, note: line.replace(/https?:\S+/g, '').replace(asin, '').replace(/[|\t,;]+/g, ' ').trim().slice(0, 60) });
 }
 const add = [];

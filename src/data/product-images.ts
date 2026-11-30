@@ -71,4 +71,9 @@ export const PRODUCT_IMAGES: Record<string, string> = {
   B0C37J6WN6: 'https://m.media-amazon.com/images/I/71JJKUXrlML._AC_SL1500_.jpg', // ZACME 7.4QT Household Stand Mixer 800W
   B000P9CWNY: 'https://m.media-amazon.com/images/I/714nBEMOx2L._AC_SL1500_.jpg', // KitchenAid Pro 600 Series 6-Quart Bowl-Lift Stand Mixer KP26M1X
   B07S98411N: '/img/wp/60802a3e4b-81-hcygdo1l-ac-sx679.jpg', // Ninja CE251 12-Cup Programmable Coffee Brewer (local copy)
+  B079D9B82W: 'https://m.media-amazon.com/images/I/613I7Ryq27L._AC_SL1500_.jpg', // OXO Good Grips 11 lb Food Scale with Pull-Out Display
+  B0007GAWRS: 'https://m.media-amazon.com/images/I/91qJshBauqL._AC_SL1500_.jpg', // Escali Primo P115 Digital Food Scale
+  B0113UZJE2: 'https://m.media-amazon.com/images/I/91YrLTBnMcL._AC_SL1500_.jpg', // Etekcity EK6015 Food Kitchen Scale
+  B09QFWXSD8: 'https://m.media-amazon.com/images/I/81aBZ+-a9yL._AC_SL1500_.jpg', // Greater Goods 22 lb Food Scale
+  B08CD1M7DT: 'https://m.media-amazon.com/images/I/711H4a2GRJL._AC_SL1500_.jpg', // Etekcity Nutrition Smart Scale ESN90
 };
