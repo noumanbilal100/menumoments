@@ -55,7 +55,11 @@ export const metadata: Metadata = {
     description: SITE.description,
     images: [DEFAULT_SOCIAL_IMAGE],
   },
-  verification: { google: 'jU81E-AAancEqk9T4n3MggiN33tgfHHOQHeTbuTRdWc' },
+  verification: {
+    google: 'jU81E-AAancEqk9T4n3MggiN33tgfHHOQHeTbuTRdWc',
+    // Bing Webmaster Tools.
+    other: { 'msvalidate.01': '7CFE9A5DE95E2C9C201159F44005FFBB' },
+  },
   other: ADSENSE_CLIENT ? { 'google-adsense-account': ADSENSE_CLIENT } : undefined,
 };
 
