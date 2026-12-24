@@ -19,6 +19,17 @@ interface Props {
   className?: string;
   /** Optional inline label above the ad (transparency for readers). */
   label?: string;
+  /**
+   * Fixed height in px. The unit then fills exactly that box (AdSense picks an
+   * ad that fits), so it can never grow and push the page down.
+   */
+  height?: number;
+  /**
+   * Only request an ad when the viewport is at least this wide. Pair it with a
+   * class that hides the wrapper below the same width, so the space is held
+   * on wide screens from the first paint and never appears on narrow ones.
+   */
+  minWidth?: number;
 }
 
 declare global {
@@ -40,18 +51,22 @@ export function AdSlot({
   responsive = true,
   className,
   label = 'Advertisement',
+  height,
+  minWidth,
 }: Props) {
   const pushed = useRef(false);
 
   useEffect(() => {
     if (!ADSENSE_CLIENT || !slot || pushed.current) return;
+    // A hidden unit has no width, and AdSense rejects it with an error.
+    if (minWidth && !window.matchMedia(`(min-width: ${minWidth}px)`).matches) return;
     try {
       (window.adsbygoogle = window.adsbygoogle || []).push({});
       pushed.current = true;
     } catch {
       // AdSense not ready yet — will retry on next mount.
     }
-  }, [slot]);
+  }, [slot, minWidth]);
 
   if (!ADSENSE_CLIENT || !slot) return null;
 
@@ -63,16 +78,26 @@ export function AdSlot({
         </p>
       )}
       {/* Space is held for the ad before it arrives, so the article doesn't jump when it fills. */}
-      <ins
-        className="adsbygoogle"
-        style={{ display: 'block', minHeight: format === 'auto' || format === 'rectangle' ? 280 : 90 }}
-        data-ad-client={ADSENSE_CLIENT}
-        data-ad-slot={slot}
-        data-ad-format={format}
-        data-ad-layout={layout}
-        data-ad-layout-key={layoutKey}
-        data-full-width-responsive={responsive ? 'true' : 'false'}
-      />
+      {height ? (
+        // Exact-size unit: no data-ad-format, so AdSense sizes the ad to this box.
+        <ins
+          className="adsbygoogle"
+          style={{ display: 'block', width: '100%', height }}
+          data-ad-client={ADSENSE_CLIENT}
+          data-ad-slot={slot}
+        />
+      ) : (
+        <ins
+          className="adsbygoogle"
+          style={{ display: 'block', minHeight: format === 'auto' || format === 'rectangle' ? 280 : 90 }}
+          data-ad-client={ADSENSE_CLIENT}
+          data-ad-slot={slot}
+          data-ad-format={format}
+          data-ad-layout={layout}
+          data-ad-layout-key={layoutKey}
+          data-full-width-responsive={responsive ? 'true' : 'false'}
+        />
+      )}
     </div>
   );
 }

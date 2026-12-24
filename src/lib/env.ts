@@ -33,6 +33,8 @@ const slot = (value: string | undefined, fallback: string) => {
   return v.toLowerCase() === 'off' ? '' : v;
 };
 export const ADSENSE_SLOTS = {
+  /** "Menu Top" display unit: a 90px banner under the site menu, desktop only. */
+  menuTop: slot(process.env.NEXT_PUBLIC_ADSENSE_SLOT_MENU_TOP, '5146087563'),
   /** "Before Content" display unit. */
   inArticleTop: slot(process.env.NEXT_PUBLIC_ADSENSE_SLOT_ARTICLE_TOP, '4443867103'),
   /** "After parahgrapgh 2" display unit. */

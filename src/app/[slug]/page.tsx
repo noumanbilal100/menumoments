@@ -235,6 +235,18 @@ export default async function PostPage({
       <JsonLd data={postJsonLd(post)} />
       <JsonLd data={postBreadcrumbJsonLd(post)} />
 
+      {/* "Menu Top" banner, desktop only: on a phone, Before Content is already near the top. */}
+      {adsOn && ADSENSE_SLOTS.menuTop && (
+        <div className="mx-auto max-w-wide px-6">
+          <AdSlot
+            slot={ADSENSE_SLOTS.menuTop}
+            height={90}
+            minWidth={1024}
+            className="mt-6 mb-0 hidden lg:block"
+          />
+        </div>
+      )}
+
       {/* Article header ---------------------------------------------- */}
       <header className="relative overflow-hidden border-b border-bone-200 dark:border-char-500">
         <div className="pointer-events-none absolute -right-6 top-16 hidden text-ember-200 md:block">
@@ -422,7 +434,7 @@ export default async function PostPage({
                 </div>
               )}
               {adsOn && ADSENSE_SLOTS.sidebar && (
-                <AdSlot slot={ADSENSE_SLOTS.sidebar} format="auto" className="my-0" />
+                <AdSlot slot={ADSENSE_SLOTS.sidebar} format="auto" minWidth={1024} className="my-0" />
               )}
               {relatedFiltered.length > 0 && (
                 <div>
