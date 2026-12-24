@@ -63,7 +63,6 @@ export const LEGACY_POSTS: LegacyPost[] = [
   { slug: 'cast-iron-skillet-chicken', categories: ['recipes', 'dinner', 'cookware'] },
 
   // Kitchen appliances & gear guides
-  { slug: 'homemade-sugar-wax-guide-natural-hair-removal-recipes-tips-uses', categories: ['recipes', 'ingredient-guides'] },
   { slug: 'stand-mixer-for-cakes-what-to-look-for-best-stand-mixer-buying-guide', categories: ['kitchen-appliances', 'best-kitchen-products'] },
   { slug: 'best-stand-mixer-for-beginners-top-kitchenaid-cuisinart-reviewed', categories: ['kitchen-appliances', 'best-kitchen-products', 'kitchen-product-reviews'] },
   { slug: 'stand-mixer-vs-hand-mixer-which-one-is-right-for-your-baking-needs', categories: ['kitchen-appliances', 'food-and-kitchen-comparisons'] },
@@ -171,12 +170,10 @@ export const LEGACY_POSTS: LegacyPost[] = [
   { slug: 'effective-lemon-balm-tea-recipes-to-support-natural-weight-loss-and-calm', categories: ['recipes', 'drinks-and-beverages', 'healthy-eating'] },
   { slug: 'delicious-meatloaf-recipes-without-breadcrumbs-easy-moist-meatloaf-ideas', categories: ['recipes', 'dinner'] },
   { slug: 'biltong-food-recipes-traditional-south-african-biltong-guide-dishes', categories: ['recipes', 'international-cuisine'] },
-  { slug: 'whipped-tallow-balm-homemade-tallow-lotion-recipe-for-nourished-skin', categories: ['recipes'] },
   { slug: 'jimmy-dean-breakfast-sausage-seasoning-recipe-make-authentic-copycat-sausage-at-home', categories: ['recipes', 'breakfast'] },
   { slug: 'hot-cocoa-mix-recipe-without-dry-milk-homemade-hot-chocolate-guide', categories: ['recipes', 'drinks-and-beverages'] },
   { slug: 'frying-saucer-recipe-crispy-homemade-saucer-pastries-with-savory-fillings', categories: ['recipes', 'snacks'] },
   { slug: 'amish-applesauce-cake-recipe-moist-old-fashioned-cake-with-raisins-and-walnuts', categories: ['recipes', 'desserts', 'baking'] },
-  { slug: 'french-mulberry-bug-spray-recipe-a-natural-beautyberry-based-insect-repellent', categories: ['recipes'] },
   { slug: 'gaps-cream-cheese-dessert-recipe-a-gut-friendly-cheesecake-alternative', categories: ['recipes', 'desserts', 'healthy-eating'] },
   { slug: 'moriyo-kheer-recipe-how-to-make-sama-rice-kheer-for-fasting-days', categories: ['recipes', 'desserts', 'international-cuisine'] },
   { slug: 'birria-bombs-recipe-make-birria-tacos-and-ez-bombs-that-ignite-your-tastebuds', categories: ['recipes', 'international-cuisine', 'dinner'] },
@@ -184,7 +181,6 @@ export const LEGACY_POSTS: LegacyPost[] = [
   { slug: 'alabama-hot-pockets-recipe-spicy-cheesy-homemade-comfort-food', categories: ['recipes', 'snacks'] },
   { slug: 'terra-massoud-recipe-bold-middle-eastern-flavors-made-easy-at-home', categories: ['recipes', 'international-cuisine'] },
   { slug: 'free-thermomix-recipes-cooking-tips-tm6-tm5-cookidoo-alyce-alexandra', categories: ['recipes', 'cooking-tips', 'kitchen-appliances'] },
-  { slug: 'measuring-and-recipe-educational-iep-goal-strategies-examples-and-life-skills-development', categories: ['recipes'] },
 ];
 
 export const LEGACY_POST_SLUGS = new Set(LEGACY_POSTS.map((p) => p.slug));

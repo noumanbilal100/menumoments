@@ -8,14 +8,10 @@
  * boxes, the feed and llms.txt, so the site no longer points at it.
  *
  * Decided with the owner on 2026-11-10. Remove a slug to bring a post back.
+ * On 2026-12-24 the owner had the five posts that were here (sugar wax,
+ * tallow lotion, breast-milk soap, bug spray, IEP goals) deleted outright.
  */
-export const NOINDEX_POSTS = new Set<string>([
-  'homemade-sugar-wax-guide-natural-hair-removal-recipes-tips-uses',
-  'whipped-tallow-balm-homemade-tallow-lotion-recipe-for-nourished-skin',
-  'how-to-make-gentle-and-natural-breast-milk-soap-at-home-step-by-step-recipe',
-  'french-mulberry-bug-spray-recipe-a-natural-beautyberry-based-insect-repellent',
-  'measuring-and-recipe-educational-iep-goal-strategies-examples-and-life-skills-development',
-]);
+export const NOINDEX_POSTS = new Set<string>([]);
 
 export function isNoindexPost(slug: string): boolean {
   return NOINDEX_POSTS.has(slug);
