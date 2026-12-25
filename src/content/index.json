@@ -1,5 +1,385 @@
 [
   {
+    "slug": "torchys-tacos-happy-hour",
+    "title": "Torchy's Tacos Happy Hour: Hooky Hour Times and Half-Price Margaritas",
+    "excerpt": "Torchy's Tacos calls its happy hour Hooky Hour. It runs on weekdays from 2 to 5 pm at select restaurants, with half-priced house margaritas and beer.",
+    "publishedAt": "2026-12-25T10:48:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/torchys-tacos-happy-hour.webp",
+      "alt": "Torchy's Tacos Hooky Hour at a glance: weekdays 2 to 5 pm, half-price house margaritas and beer at select restaurants"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T10:48:00"
+  },
+  {
+    "slug": "taco-bell-happier-hour",
+    "title": "Taco Bell Happier Hour: Times, $1 Drinks and Freezes Explained",
+    "excerpt": "Taco Bell's happy hour is called Happier Hour. It runs every day from 2 to 5 pm at participating restaurants, with $1 medium fountain drinks and regular Freezes, plus $2 Dirty Sodas and Agua Refrescas.",
+    "publishedAt": "2026-12-25T10:06:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/taco-bell-happier-hour.webp",
+      "alt": "Taco Bell Happier Hour at a glance: daily 2 to 5 pm, $1 medium fountain drinks and regular Freezes, $2 Dirty Sodas and Agua Refrescas"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T10:06:00"
+  },
+  {
+    "slug": "stk-happy-hour",
+    "title": "STK Happy Hour: Social Hour Times, $3 $6 $9 Menu and Late Night",
+    "excerpt": "STK Steakhouse calls its happy hour Social Hour. Most locations price bites and specialty cocktails at $3, $6 and $9 in the bar, lounge and patio, on weekday afternoons and late at night.",
+    "publishedAt": "2026-12-25T10:21:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/stk-happy-hour.webp",
+      "alt": "STK Social Hour at a glance: $3, $6 and $9 bites and cocktails in the bar, lounge and patio, weekday afternoons and late night"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T10:21:00"
+  },
+  {
+    "slug": "ra-sushi-happy-hour",
+    "title": "RA Sushi Happy Hour: All-Day Mondays and Tuesdays, $3 $6 $9 Menu",
+    "excerpt": "RA Sushi has one of the longest happy hours of any chain: all day on Mondays and Tuesdays, twice a day Wednesday to Saturday, and from 3 pm to close on Sundays, with a $3, $6 and $9 menu.",
+    "publishedAt": "2026-12-25T10:51:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/ra-sushi-happy-hour.webp",
+      "alt": "RA Sushi happy hour at a glance: all day Monday and Tuesday, $3, $6 and $9 sushi, small plates and drinks"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T10:51:00"
+  },
+  {
+    "slug": "postino-happy-hour",
+    "title": "Postino Happy Hour: $6 Wine Before 5 pm and the $25 Board and Bottle",
+    "excerpt": "Postino WineCafé pours $6 glasses of select wine and $6 pitchers of beer every day until 5 pm. On Monday and Tuesday nights after 8 pm, a bottle of wine and a bruschetta board are $25.",
+    "publishedAt": "2026-12-25T10:42:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/postino-happy-hour.webp",
+      "alt": "Postino happy hour at a glance: $6 select wine and $6 beer pitchers daily until 5 pm, $25 bottle and bruschetta board Monday and Tuesday after 8 pm"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T10:42:00"
+  },
+  {
+    "slug": "pf-changs-happy-hour",
+    "title": "P.F. Chang's Happy Hour: Times, Menu and Prices",
+    "excerpt": "P.F. Chang's happy hour is a weekday, dine-in offer. The latest reported menu runs 3 to 6 pm with $6 select beer and wine, $9 cocktails and $12 full-size appetizers, though times and prices vary by location.",
+    "publishedAt": "2026-12-25T10:33:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/pf-changs-happy-hour.webp",
+      "alt": "P.F. Chang's happy hour at a glance: weekdays, $6 beer and wine, $9 cocktails, $12 full-size appetizers, dine-in"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T10:33:00"
+  },
+  {
+    "slug": "lazy-dog-happy-hour",
+    "title": "Lazy Dog Happy Hour: Times, Late-Night Menu and Prices",
+    "excerpt": "Lazy Dog Restaurant & Bar runs Happy Hour + Late Night at most locations, typically weekdays from 3 to 6 pm and Sunday to Thursday from 9 pm, with select starters and drinks starting at a few dollars.",
+    "publishedAt": "2026-12-25T10:24:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/lazy-dog-happy-hour.webp",
+      "alt": "Lazy Dog happy hour at a glance: weekdays 3 to 6 pm, late night Sunday to Thursday from 9 pm, select starters and drinks from a few dollars"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T10:24:00"
+  },
+  {
+    "slug": "kona-grill-happy-hour",
+    "title": "Kona Grill Happy Hour: Times, $3 $6 $9 Menu and Late-Night Deals",
+    "excerpt": "Kona Grill happy hour is built on $3, $6 and $9 prices for sushi, bar bites and cocktails. Many locations run it on weekday afternoons and late at night, and some go all day on Mondays.",
+    "publishedAt": "2026-12-25T10:09:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/kona-grill-happy-hour.webp",
+      "alt": "Kona Grill happy hour at a glance: $3, $6 and $9 sushi, bar bites and cocktails, weekday afternoons and late night"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T10:09:00"
+  },
+  {
+    "slug": "kabuki-happy-hour",
+    "title": "Kabuki Happy Hour: Times, Reverse Happy Hour and Sushi Deals",
+    "excerpt": "Kabuki Japanese Restaurant runs an afternoon happy hour and a late-night reverse happy hour at many locations, with discounted sushi rolls, Japanese small plates and drinks. Times differ by restaurant.",
+    "publishedAt": "2026-12-25T10:30:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/kabuki-happy-hour.webp",
+      "alt": "Kabuki happy hour at a glance: weekdays 3 to 6 pm and reverse happy hour late night, sushi rolls, small plates and drinks"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T10:30:00"
+  },
+  {
+    "slug": "hteao-happy-hour",
+    "title": "HTeaO Happy Hour: Time, Half-Price Tea and BOGO Deals",
+    "excerpt": "HTeaO happy hour runs every day from 2 to 4 pm. Traditionally, every iced tea is half price during those two hours, and some stores have switched to a buy one, get one free deal.",
+    "publishedAt": "2026-12-25T10:36:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/hteao-happy-hour.webp",
+      "alt": "HTeaO happy hour at a glance: daily 2 to 4 pm, half-price iced tea at many stores, buy one get one free at some"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T10:36:00"
+  },
+  {
+    "slug": "happy-hour-guide",
+    "title": "Happy Hour Guide: What It Is, Typical Times and Chain Restaurant Deals",
+    "excerpt": "Happy hour is a set window, usually on weekday afternoons, when bars and restaurants discount drinks and small plates. Here is what it means, when it usually happens, how reverse happy hour works and what popular chains offer.",
+    "publishedAt": "2026-12-25T11:00:00",
+    "readingMinutes": 6,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/happy-hour-guide.webp",
+      "alt": "Happy hour guide: typical weekday times of 3 to 6 or 4 to 7 pm, reverse happy hour late at night, and chain restaurant deals"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T11:00:00"
+  },
+  {
+    "slug": "flemings-happy-hour",
+    "title": "Fleming's Happy Hour: Times, Bar Menu and the 5 for $6 'til 7 Tradition",
+    "excerpt": "Fleming's Prime Steakhouse & Wine Bar runs its happy hour in the bar, traditionally from 5 to 7 pm, with a short list of cocktails, wines by the glass and appetizers at a single low price.",
+    "publishedAt": "2026-12-25T10:45:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/flemings-happy-hour.webp",
+      "alt": "Fleming's happy hour at a glance: bar menu from 5 to 7 pm, cocktails, wines by the glass and appetizers"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T10:45:00"
+  },
+  {
+    "slug": "dave-and-busters-happy-hour",
+    "title": "Dave & Buster's Happy Hour: Times, $5 Drinks and Half-Price Games",
+    "excerpt": "Dave & Buster's happy hour typically runs on weekdays from 4 to 7 pm and late at night Sunday to Thursday, with $5 select beverages. Wednesday adds half-price games all day.",
+    "publishedAt": "2026-12-25T10:54:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/dave-and-busters-happy-hour.webp",
+      "alt": "Dave and Buster's happy hour at a glance: weekdays 4 to 7 pm, late night Sunday to Thursday, $5 select drinks, half-price games on Wednesday"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T10:54:00"
+  },
+  {
+    "slug": "coopers-hawk-happy-hour",
+    "title": "Cooper's Hawk Happy Hour: Wine O'Clock Times, Menu and Wine Deals",
+    "excerpt": "Cooper's Hawk Winery & Restaurant calls its happy hour Wine O'Clock. It usually runs Monday to Friday from 3 to 5:30 pm, with five appetizers you can only get during happy hour, exclusive house wines and a sangria flight.",
+    "publishedAt": "2026-12-25T10:18:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/coopers-hawk-happy-hour.webp",
+      "alt": "Cooper's Hawk Wine O'Clock happy hour at a glance: Monday to Friday 3 to 5:30 pm, five exclusive appetizers, house wines and sangria flight"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T10:18:00"
+  },
+  {
+    "slug": "cheesecake-factory-happy-hour",
+    "title": "Cheesecake Factory Happy Hour: Times, Menu and What It Costs",
+    "excerpt": "The Cheesecake Factory happy hour runs weekdays from 4 to 6 pm in the bar at most locations, with a list of discounted appetizers, small plates and drinks. Here is what to expect and how to check your restaurant.",
+    "publishedAt": "2026-12-25T10:03:00",
+    "readingMinutes": 4,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/cheesecake-factory-happy-hour.webp",
+      "alt": "Cheesecake Factory happy hour at a glance: Monday to Friday 4 to 6 pm in the bar, discounted appetizers, small plates and cocktails"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T10:03:00"
+  },
+  {
+    "slug": "carrabbas-happy-hour",
+    "title": "Carrabba's Happy Hour: Daily Times, $7 Bites and Drink Specials",
+    "excerpt": "Carrabba's Italian Grill runs happy hour every day in the C Bar, starting at 4 pm. The menu launched with $7 Italian bites, $7 cocktails, $3 draft beers and $25 sangria pitchers.",
+    "publishedAt": "2026-12-25T10:27:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/carrabbas-happy-hour.webp",
+      "alt": "Carrabba's happy hour at a glance: daily from 4 pm in the C Bar, $7 Italian bites, $7 cocktails and $3 draft beers"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T10:27:00"
+  },
+  {
+    "slug": "california-pizza-kitchen-happy-hour",
+    "title": "California Pizza Kitchen Happy Hour: CPK Times, $6 Pizza and Beer Deal",
+    "excerpt": "CPK Happy Hours run Monday to Friday from 3 to 5 pm for dine-in guests. At launch, the deal paired a 7-inch pizza with a draft beer for $6, with other drinks and starters half off.",
+    "publishedAt": "2026-12-25T10:39:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/california-pizza-kitchen-happy-hour.webp",
+      "alt": "California Pizza Kitchen happy hour at a glance: Monday to Friday 3 to 5 pm, 7-inch pizza and draft beer for $6, drinks and starters half off"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T10:39:00"
+  },
+  {
+    "slug": "bonefish-grill-happy-hour",
+    "title": "Bonefish Grill Happy Hour: Social Hour Times, Menu and Bang Wednesday",
+    "excerpt": "Bonefish Grill calls its happy hour Social Hour. It usually runs on weekdays from about 4 to 6:30 pm in the bar, with shareable starters and drinks, and Bang Wednesday adds $7 Bang Bang Shrimp.",
+    "publishedAt": "2026-12-25T10:12:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/bonefish-grill-happy-hour.webp",
+      "alt": "Bonefish Grill Social Hour at a glance: weekdays from about 4 pm in the bar, shareable starters, drinks and $7 Bang Bang Shrimp on Wednesday"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T10:12:00"
+  },
+  {
+    "slug": "54th-street-happy-hour",
+    "title": "54th Street Happy Hour: Times, Late-Night Menu and What to Order",
+    "excerpt": "54th Street Bar & Grill has two happy hour windows: weekday afternoons, listed as 3 to 6 pm, and a late-night happy hour from 9 pm to close. Here is what to expect and how to confirm your location's times.",
+    "publishedAt": "2026-12-25T10:15:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/54th-street-happy-hour.webp",
+      "alt": "54th Street Bar and Grill happy hour at a glance: weekdays 3 to 6 pm and late night from 9 pm, drink and food specials, dine-in"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T10:15:00"
+  },
+  {
+    "slug": "yard-house-happy-hour",
+    "title": "Yard House Happy Hour: Times, Menu, Specials and Late-Night Deals",
+    "excerpt": "Yard House happy hour usually runs Monday through Friday from 3 to 6 pm, with a late-night window at many locations. Here is what is typically discounted, how the late-night deal works and how to check your local schedule.",
+    "publishedAt": "2026-12-25T10:00:00",
+    "readingMinutes": 5,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/yard-house-happy-hour.webp",
+      "alt": "Yard House happy hour at a glance: weekday 3 to 6 pm, late night at many locations, half-price appetizers and pizzas, discounted drinks"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-25T10:00:00"
+  },
+  {
     "slug": "can-you-leave-a-crockpot-on-overnight",
     "title": "Can You Leave a Crockpot on Overnight? Safety Tips for All-Night Slow Cooking",
     "excerpt": "Yes, slow cookers are designed to run unattended for hours, including overnight, if they are in good condition and used correctly. Here are the safety rules, the best setting, and what to do with the food in the morning.",
