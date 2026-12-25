@@ -54,48 +54,11 @@ export function deriveKindAndRecipe(
   )
     diet.push('quick');
 
-  let prep = 15;
-  let cook = 25;
-  let servings = 4;
-  if (catSet.has('breakfast')) {
-    prep = 10;
-    cook = 15;
-  }
-  if (catSet.has('desserts') || catSet.has('baking')) {
-    prep = 20;
-    cook = 35;
-    servings = 8;
-  }
-  if (catSet.has('drinks-and-beverages')) {
-    prep = 5;
-    cook = 0;
-    servings = 2;
-  }
-  if (catSet.has('snacks') || catSet.has('appetizers')) {
-    prep = 10;
-    cook = 15;
-    servings = 6;
-  }
-  if (catSet.has('quick-and-easy-meals')) {
-    prep = 10;
-    cook = 15;
-  }
-  if (s.includes('crock-pot') || s.includes('crockpot') || s.includes('slow')) {
-    prep = 15;
-    cook = 240;
-  }
-
-  const total = prep + cook;
-  const difficulty: RecipeMeta['difficulty'] =
-    total < 30 ? 'easy' : total > 90 ? 'advanced' : 'medium';
-
+  // Times, servings and difficulty are not guessed from the category any more:
+  // readers took them as facts. postFromFile() adds the ones the post states.
   return {
     kind,
     recipe: {
-      prepMinutes: prep,
-      cookMinutes: cook,
-      servings,
-      difficulty,
       diet: diet.length ? diet : undefined,
     },
   };

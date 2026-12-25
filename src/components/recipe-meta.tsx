@@ -19,14 +19,19 @@ const STAT_ICONS: Record<string, React.ReactNode> = {
   Difficulty: <Sparkle size={18} />,
 };
 
+/** Shows only the times and servings the post states; with none, nothing renders. */
 export function RecipeMetaBar({ recipe }: { recipe: RecipeMeta }) {
+  const { prepMinutes: prep, cookMinutes: cook } = recipe;
+  const total = recipe.totalMinutes ?? (prep !== undefined && cook !== undefined ? prep + cook : undefined);
   const stats = [
-    { label: 'Prep', value: formatMinutes(recipe.prepMinutes) },
-    { label: 'Cook', value: formatMinutes(recipe.cookMinutes) },
-    { label: 'Total', value: formatMinutes((recipe.prepMinutes ?? 0) + (recipe.cookMinutes ?? 0)) },
+    // A cocktail's "Cook time: 0 minutes" is left out rather than shown as a dash.
+    prep ? { label: 'Prep', value: formatMinutes(prep) } : null,
+    cook ? { label: 'Cook', value: formatMinutes(cook) } : null,
+    total ? { label: 'Total', value: formatMinutes(total) } : null,
     recipe.servings ? { label: 'Serves', value: String(recipe.servings) } : null,
     recipe.difficulty ? { label: 'Difficulty', value: cap(recipe.difficulty) } : null,
   ].filter(Boolean) as Array<{ label: string; value: string }>;
+  if (stats.length === 0) return null;
 
   return (
     <aside

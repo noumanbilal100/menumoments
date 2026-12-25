@@ -13,6 +13,7 @@ import { readContentFile } from './content-files';
 import indexData from '@/content/index.json';
 import { isNoindexPost } from '@/data/noindex-posts';
 import { deriveKindAndRecipe } from './recipe-derive';
+import { recipeFacts } from './recipe-extract';
 import { categoriesFor } from './category-map';
 import type { Post, PostSeo } from './content';
 
@@ -68,7 +69,10 @@ export interface PostFile {
 /** A stored post as the site renders it. */
 export function postFromFile(data: PostFile): Post {
   const categories = categoriesFor(data.slug, data.title, data.wpCategorySlugs ?? []);
-  const { kind, recipe } = deriveKindAndRecipe(data.slug, categories);
+  const derived = deriveKindAndRecipe(data.slug, categories);
+  const { kind } = derived;
+  // Recipe times and servings only when the post states them.
+  const recipe = derived.recipe ? { ...derived.recipe, ...recipeFacts(data.html) } : undefined;
 
   return {
     slug: data.slug,

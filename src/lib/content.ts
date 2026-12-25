@@ -21,8 +21,10 @@ export type DietTag =
   | 'quick';
 
 export interface RecipeMeta {
+  /** Only what the post's own text states; see recipeFacts(). */
   prepMinutes?: number;
   cookMinutes?: number;
+  totalMinutes?: number;
   servings?: number;
   difficulty?: 'easy' | 'medium' | 'advanced';
   cuisine?: string;

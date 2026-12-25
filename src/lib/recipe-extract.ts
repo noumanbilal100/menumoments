@@ -205,6 +205,19 @@ function extractSteps(tokens: Token[]): ExtractedStep[] | null {
   return usable.length >= 2 && usable.length <= MAX_STEPS ? usable : null;
 }
 
+/** Times and servings the post itself states ("Prep time: 15 minutes"); nothing is guessed. */
+export function recipeFacts(html: string): Pick<ExtractedRecipe, 'prepMinutes' | 'cookMinutes' | 'totalMinutes' | 'servings'> {
+  const text = plain(html);
+  // "Servings 6–8" is a range: skipped, not shown as "Serves 6".
+  const servings = text.match(/\b(?:servings?|serves|yield)\s*[:\-–—]?\s*(\d{1,3})\b(?!\s*(?:[–—-]|to)\s*\d)/i);
+  return {
+    prepMinutes: minutesAfter('prep(?:aration)?\\s*time', text),
+    cookMinutes: minutesAfter('cook(?:ing)?\\s*time', text),
+    totalMinutes: minutesAfter('total\\s*time', text),
+    servings: servings ? Number(servings[1]) : undefined,
+  };
+}
+
 function minutesAfter(label: string, text: string): number | undefined {
   const m = text.match(
     new RegExp(`${label}\\s*[:\\-–—]?\\s*(?:about\\s*)?(\\d+)\\s*(hours?|hrs?|minutes?|mins?)(?:\\s*(?:and\\s*)?(\\d+)\\s*(?:minutes?|mins?))?`, 'i'),
@@ -236,14 +249,5 @@ export function extractRecipe(html: string, title: string): ExtractedRecipe | nu
   const steps = extractSteps(tokens);
   if (!steps) return null;
 
-  const text = plain(html);
-  const servings = text.match(/\b(?:servings?|serves|yield)\s*[:\-–—]?\s*(\d{1,3})\b/i);
-  return {
-    ingredients,
-    steps,
-    prepMinutes: minutesAfter('prep(?:aration)?\\s*time', text),
-    cookMinutes: minutesAfter('cook(?:ing)?\\s*time', text),
-    totalMinutes: minutesAfter('total\\s*time', text),
-    servings: servings ? Number(servings[1]) : undefined,
-  };
+  return { ingredients, steps, ...recipeFacts(html) };
 }
