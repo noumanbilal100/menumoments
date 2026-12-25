@@ -68,6 +68,11 @@ export function stripPastedMarkup(html: string): string {
     .replace(/\s(?:data-(?:turn|turn-id|turn-role|testid|scroll-anchor|start|end|message-author-role|message-id|message-model-slug|writing-block|is-last-node|is-only-node|col-size|sheets-root)|dir|tabindex)(?:=(["'])[\s\S]*?\1)?(?=[\s/>])/gi, '')
     .replace(/<h([1-6])\b[^>]*>(?:\s|&nbsp;|<br\s*\/?>|<(?:strong|b|em|span)\b[^>]*>\s*<\/(?:strong|b|em|span)>)*<\/h\1>/gi, '')
     .replace(/<p>(?:\s|&nbsp;|<br\s*\/?>)*<\/p>/gi, '')
+    // Links that lead nowhere: AI chat tools drop the href of a cited link,
+    // and some posts kept "#" placeholders. Search engines report them as
+    // uncrawlable, so keep the words and drop the link. Anchors with an id
+    // or name are jump targets and stay.
+    .replace(/<a\b(?![^>]*\b(?:id|name)=)(?:(?![^>]*\bhref=)|(?=[^>]*\bhref=(["'])#\1))[^>]*>([\s\S]*?)<\/a>/gi, '$2')
     .replace(/\?utm_source=(?:chatgpt\.com|openai)(["'])/gi, '$1')
     .replace(/\?utm_source=(?:chatgpt\.com|openai)&(?:amp;)?/gi, '?')
     .replace(/&(?:amp;)?utm_source=(?:chatgpt\.com|openai)/gi, '');

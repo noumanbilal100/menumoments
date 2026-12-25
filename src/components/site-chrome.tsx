@@ -22,7 +22,10 @@ export function SiteChrome({
   return (
     <>
       {top}
-      <main id="main" className="animate-fade-in">
+      {/* No fade-in here: Chrome skips content painted at opacity 0 when it
+          measures Largest Contentful Paint, so a page-wide fade made the late
+          cookie banner the LCP element instead of the title. */}
+      <main id="main">
         {children}
       </main>
       {bottom}

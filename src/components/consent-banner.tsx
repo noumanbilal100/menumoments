@@ -46,9 +46,9 @@ export function ConsentBanner() {
       <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
         <p className="text-char-300 dark:text-bone-100">
           We use cookies to serve ads and understand how the site is used. You can accept, or
-          continue with only essential cookies.{' '}
+          continue with only essential cookies. See our{' '}
           <a href="/privacy-policy" className="underline hover:text-ember-500">
-            Learn more
+            privacy policy
           </a>
           .
         </p>
