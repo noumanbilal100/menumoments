@@ -28,6 +28,7 @@ import { toolForPost } from '@/data/tools';
 import { guideCluster, insertMidArticle, readNextFor, readNextHtml } from '@/lib/read-next';
 import { postTrail } from '@/lib/silo';
 import { cleanPostHtml } from '@/lib/clean-html';
+import { splitGlance } from '@/lib/glance';
 import { getSitePage, listSitePages } from '@/lib/site-pages';
 import { getFreshPost, getFreshSitePage } from '@/lib/fresh-content';
 import { blockForPost, splitBeforeHeading } from '@/data/post-products';
@@ -222,7 +223,9 @@ export default async function PostPage({
   const adsOn = shouldShowAds(post);
   // "Read next" in the middle of the text: in-silo posts the page doesn't already link.
   const readNext = await readNextFor(post, new Set(relatedFiltered.map((r) => r.slug)));
-  const bodyHtml = insertMidArticle(post.html, readNextHtml(readNext));
+  // The "at a glance" answer goes under the title; the body keeps the rest.
+  const [glanceHtml, mainHtml] = splitGlance(post.html);
+  const bodyHtml = insertMidArticle(mainHtml, readNextHtml(readNext));
   const productAnchor = blockForPost(post.slug)?.beforeHeading;
   const productSplit = productAnchor ? splitBeforeHeading(bodyHtml, productAnchor) : null;
   const firstPart = productSplit ? productSplit[0] : bodyHtml;
@@ -268,10 +271,16 @@ export default async function PostPage({
               {post.title}
             </h1>
             <Squiggle className="mt-4 text-ember-300" />
-            {post.excerpt && (
-              <p className="mt-4 line-clamp-3 max-w-prose text-base leading-relaxed text-char-200 sm:mt-6 sm:line-clamp-none sm:text-lg">
-                {post.excerpt}
-              </p>
+            {/* The answer the reader searched for, before the hero and the ads.
+                It says what the excerpt says, so it takes the excerpt's place. */}
+            {glanceHtml ? (
+              <div className="mt-6 max-w-prose" dangerouslySetInnerHTML={{ __html: glanceHtml }} />
+            ) : (
+              post.excerpt && (
+                <p className="mt-4 line-clamp-3 max-w-prose text-base leading-relaxed text-char-200 sm:mt-6 sm:line-clamp-none sm:text-lg">
+                  {post.excerpt}
+                </p>
+              )
             )}
           </div>
 

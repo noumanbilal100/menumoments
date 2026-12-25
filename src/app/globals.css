@@ -668,6 +668,52 @@ body {
 :root[data-theme='dark'] .prose-article .mm-callout-note,
 .dark .prose-article .mm-callout-note { background: rgba(244, 184, 96, 0.12); color: var(--fg); }
 
+/* "At a glance": the answer a reader searched for, shown under the post title.
+   Not scoped to .prose-article: it renders in the header, outside the body. */
+.mm-glance {
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--accent);
+  border-radius: 1rem;
+  background: var(--accent-soft);
+  padding: 1rem 1.15rem 0.85rem;
+  color: var(--fg);
+}
+.mm-glance .mm-glance-title {
+  margin: 0 0 0.55rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.mm-glance ul { margin: 0; padding: 0; list-style: none; }
+.mm-glance li {
+  margin: 0;
+  padding: 0.5rem 0;
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+.mm-glance li:first-child { padding-top: 0.15rem; }
+.mm-glance li + li { border-top: 1px solid var(--border); }
+.mm-glance li strong { color: var(--fg-strong); font-weight: 700; }
+.mm-glance .mm-glance-note {
+  margin: 0.45rem 0 0;
+  font-size: 0.8rem;
+  color: var(--fg-muted);
+}
+@media (min-width: 640px) {
+  .mm-glance { padding: 1.15rem 1.4rem 0.95rem; }
+  .mm-glance li { font-size: 1.03rem; }
+}
+:root[data-theme='dark'] .mm-glance,
+.dark .mm-glance { background: rgba(200, 65, 43, 0.1); border-color: rgba(255, 255, 255, 0.12); border-top-color: var(--accent); color: var(--fg); }
+:root[data-theme='dark'] .mm-glance li + li,
+.dark .mm-glance li + li { border-top-color: rgba(255, 255, 255, 0.1); }
+:root[data-theme='dark'] .mm-glance li strong,
+.dark .mm-glance li strong { color: #fff; }
+:root[data-theme='dark'] .mm-glance .mm-glance-note,
+.dark .mm-glance .mm-glance-note { color: rgba(255, 255, 255, 0.6); }
+
 /* Card grids: criteria, sushi styles, materials, features, who-should-buy */
 .prose-article .mm-criteria,
 .prose-article .mm-styles,
