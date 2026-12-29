@@ -1,5 +1,195 @@
 [
   {
+    "slug": "sushi-happy-hour",
+    "title": "Sushi Happy Hour: The Best Chain Times, Prices and Oyster Deals",
+    "excerpt": "Sushi happy hour is one of the cheapest ways to eat good sushi. Here are the times and prices at RA Sushi, Kona Grill, Blue Sushi, Uchi, Benihana and Kabuki, plus what to know about oyster happy hours.",
+    "publishedAt": "2026-12-29T11:30:00",
+    "readingMinutes": 4,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/sushi-happy-hour.webp",
+      "alt": "Sushi happy hour times compared: RA Sushi all day Monday and Tuesday, Blue Sushi all day Sunday, Uchi daily 4 to 6 pm, Benihana weekdays 3 to 6 pm"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-29T11:30:00"
+  },
+  {
+    "slug": "islands-happy-hour",
+    "title": "Islands Happy Hour: Times, Menu and Football Season Hours",
+    "excerpt": "Islands happy hour is on every day of the week, throughout the restaurant, with bites and drinks from $3 to $10. During football season it runs all day Sunday and until close on Monday and Thursday.",
+    "publishedAt": "2026-12-29T11:20:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/islands-happy-hour.webp",
+      "alt": "Islands happy hour at a glance: daily from 3 pm, all day Sunday, until close Monday and Thursday in football season, $3 to $10 menu"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-29T11:20:00"
+  },
+  {
+    "slug": "tropical-smoothie-happy-hour",
+    "title": "Tropical Smoothie Happy Hour: Does Your Cafe Have One, and When?",
+    "excerpt": "Tropical Smoothie Cafe has no single national happy hour. Some cafes run their own half-off smoothie hours, at times that differ from store to store. Here is how to find out about yours and other ways to save.",
+    "publishedAt": "2026-12-29T11:10:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/tropical-smoothie-happy-hour.webp",
+      "alt": "Tropical Smoothie Cafe happy hour: no national schedule, some cafes offer half-off smoothies, check with your cafe"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-29T11:10:00"
+  },
+  {
+    "slug": "uchi-happy-hour",
+    "title": "Uchi Happy Hour (and Uchiko): Times by City, Menu and Prices",
+    "excerpt": "Uchi happy hour runs every day from 4 to 6 pm in most cities, and from 5 to 6:30 pm in Miami. Here are the times for Uchi and its sister restaurant Uchiko, with a look at the menu and prices.",
+    "publishedAt": "2026-12-29T11:00:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/uchi-happy-hour.webp",
+      "alt": "Uchi happy hour at a glance: daily 4 to 6 pm in most cities, 5 to 6:30 pm in Miami, Uchiko times included"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-29T11:00:00"
+  },
+  {
+    "slug": "earls-happy-hour",
+    "title": "Earls Happy Hour: Times by Location, Late Night and Brunch Deals",
+    "excerpt": "Earls Kitchen + Bar usually has two happy hours a day: 3 to 6 pm, and again from 9 or 10 pm to close. Here are the times listed for each US location, plus the weekend brunch happy hour.",
+    "publishedAt": "2026-12-29T10:50:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/earls-happy-hour.webp",
+      "alt": "Earls happy hour at a glance: 3 to 6 pm, late night from 9 or 10 pm to close, weekend brunch happy hour until noon"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-29T10:50:00"
+  },
+  {
+    "slug": "benihana-happy-hour",
+    "title": "Benihana Happy Hour: Times and the $3, $6 and $9 Menu",
+    "excerpt": "Benihana happy hour has a simple $3, $6 and $9 menu of bites, sushi and drinks, served in the sushi bar and lounge. Many restaurants run it Monday to Friday from 3 to 6 pm.",
+    "publishedAt": "2026-12-29T10:40:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/benihana-happy-hour.webp",
+      "alt": "Benihana happy hour at a glance: $3, $6 and $9 menu, Monday to Friday 3 to 6 pm in Dallas and Chicago, lounge and sushi bar only"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-29T10:40:00"
+  },
+  {
+    "slug": "bahama-breeze-happy-hour",
+    "title": "Bahama Breeze Happy Hour: Is It Still On, and Which Locations Are Left?",
+    "excerpt": "Bahama Breeze is closing for good. Six restaurants, all in Florida, were reported open in December 2026. Here is which ones are left, when they are due to close and what to know about happy hour.",
+    "publishedAt": "2026-12-29T10:30:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/bahama-breeze-happy-hour.webp",
+      "alt": "Bahama Breeze happy hour status: chain winding down, six Florida restaurants reported open in December 2026"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-29T10:30:00"
+  },
+  {
+    "slug": "arbys-happy-hour",
+    "title": "Arby's Happy Hour: Is the 2 to 5 pm Deal Still Available?",
+    "excerpt": "Arby's happy hour was a daily 2 to 5 pm snack deal at participating restaurants. We could not find a current national version, so here is what it was, how to check your store and what deals to look for now.",
+    "publishedAt": "2026-12-29T10:20:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/arbys-happy-hour.webp",
+      "alt": "Arby's happy hour status: no current national deal found, older 2 to 5 pm offer at participating stores only"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-29T10:20:00"
+  },
+  {
+    "slug": "capital-grille-happy-hour",
+    "title": "The Capital Grille Happy Hour: Capital Hours Times, Menu and Prices",
+    "excerpt": "The Capital Grille happy hour is called Capital Hours. It usually runs Monday to Friday from 3 to 6 pm in the lounge, with $10 cocktails, $8 wines and small plates you will not find on the regular menu.",
+    "publishedAt": "2026-12-29T10:10:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/capital-grille-happy-hour.webp",
+      "alt": "The Capital Grille happy hour, called Capital Hours: Monday to Friday 3 to 6 pm, lounge only, $10 cocktails and $8 wines"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-29T10:10:00"
+  },
+  {
+    "slug": "fogo-de-chao-happy-hour",
+    "title": "Fogo de Chão Happy Hour: All-Day Bar Fogo Times, Prices and Menu",
+    "excerpt": "Fogo de Chão happy hour runs all day, Monday through Thursday, at many locations, with $6 beers, $8 South American wines and $10 cocktails. Here is what is included and how to check your restaurant.",
+    "publishedAt": "2026-12-29T10:00:00",
+    "readingMinutes": 4,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/fogo-de-chao-happy-hour.webp",
+      "alt": "Fogo de Chão happy hour at a glance: all day Monday to Thursday, $6 beers, $8 South American wines, $10 cocktails"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-29T10:00:00"
+  },
+  {
     "slug": "torchys-tacos-happy-hour",
     "title": "Torchy's Tacos Happy Hour: Hooky Hour Times and Half-Price Margaritas",
     "excerpt": "Torchy's Tacos calls its happy hour Hooky Hour. It runs on weekdays from 2 to 5 pm at select restaurants, with half-priced house margaritas and beer.",
@@ -206,7 +396,7 @@
       "name": "Menu Moments",
       "avatar": null
     },
-    "updatedAt": "2026-12-25T11:00:00"
+    "updatedAt": "2026-12-29T12:00:00"
   },
   {
     "slug": "flemings-happy-hour",
@@ -4778,10 +4968,10 @@
   {
     "slug": "sonic-happy-hour-half-price-drinks-slushes-exclusive-sonic-drive-in-deals",
     "title": "Sonic Happy Hour – Half Price Drinks, Slushes & Exclusive Sonic Drive-In Deals",
-    "excerpt": "Sonic happy hour runs every day from 2 to 4 pm at participating drive-ins, with half-price drinks and slushes. Here is what is included, what is not and how the Sonic app fits in.",
+    "excerpt": "Sonic happy hour runs every day from 2 to 4 pm at participating drive-ins, with half-price drinks and slushes. Here is what is included, what is not and how the app deal changed in 2026.",
     "publishedAt": "2025-07-24T13:29:28",
-    "updatedAt": "2026-12-25T13:00:00",
-    "readingMinutes": 10,
+    "updatedAt": "2026-12-29T12:00:00",
+    "readingMinutes": 4,
     "heroImage": {
       "src": "/img/wp/96ac5a876b-imengine-prod-srp-navigacloud.webp",
       "alt": "Colorful Sonic Drive-In exterior with a large logo sign, red benches under a canopy, and landscaped greenery."
@@ -5123,10 +5313,10 @@
   {
     "slug": "bjs-daily-specials-deals-happy-hours-full-menu-prices-pizookie-deals",
     "title": "BJ’s Daily Specials, Deals & Happy Hours | Full Menu Prices & Pizookie® Deals",
-    "excerpt": "BJ's happy hour commonly runs on weekdays from about 3 to 7 pm, with late-night hours at some locations. This guide also lists BJ's daily specials, deals and Pizookie offers, day by day.",
+    "excerpt": "BJ's happy hour is commonly Monday to Friday, 3 to 7 pm, and Sunday to Thursday from 9 pm, in the bar and on the patio. This guide also covers BJ's daily specials, deals and Pizookie offers, day by day.",
     "publishedAt": "2025-07-12T09:39:12",
-    "updatedAt": "2026-12-25T13:00:00",
-    "readingMinutes": 8,
+    "updatedAt": "2026-12-29T12:00:00",
+    "readingMinutes": 9,
     "heroImage": {
       "src": "/img/wp/90756b0d47-generated-image-october-17-2025-2-19pm.webp",
       "alt": "BJ's Restaurant Brewhouse daily specials menu board with images of deep dish pizza, prime rib, baby back ribs, and Pizookie desserts."
@@ -5617,10 +5807,10 @@
   {
     "slug": "chilis-happy-hour-deals-unbeatable-food-and-drink-specials-you-cant-miss",
     "title": "Chili’s Happy Hour Deals: Unbeatable Food and Drink Specials You Can’t Miss",
-    "excerpt": "Chili's happy hour usually runs on weekday afternoons, roughly 3 to 6 or 7 pm, with a late-night window at many locations and a low-priced Margarita of the Month all day. Here are the typical times and deals.",
+    "excerpt": "Chili's happy hour usually runs on weekdays from 3 to 6 pm, with beer from about $3 and house wine around $5, plus a $6 Margarita of the Month all day. Here are the times, the prices and how to check your location.",
     "publishedAt": "2025-07-08T08:54:18",
-    "updatedAt": "2026-12-25T13:00:00",
-    "readingMinutes": 8,
+    "updatedAt": "2026-12-29T12:00:00",
+    "readingMinutes": 3,
     "heroImage": {
       "src": "/img/wp/b23fd9ca24-chilis-happy-hour-must-try-menu-specials.webp",
       "alt": "Exterior of a Chili’s restaurant with stone and wood siding, black awnings, the red chili pepper logo, and visible street number 11910, with handicap parking signs in front."
