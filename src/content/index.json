@@ -1,5 +1,195 @@
 [
   {
+    "slug": "weekend-happy-hour",
+    "title": "Sunday and Saturday Happy Hour: Restaurants With Weekend Deals",
+    "excerpt": "Most happy hours stop on Friday, but several chains run one on Saturday and Sunday too. Here are the restaurants with weekend happy hour, their times, and good picks for Thursday.",
+    "publishedAt": "2026-12-30T10:58:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/weekend-happy-hour.webp",
+      "alt": "Weekend happy hour at a glance: Blue Sushi and RA Sushi on Sunday, Carrabba's, Postino and Uchi every day"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-30T10:58:00"
+  },
+  {
+    "slug": "hooters-happy-hour",
+    "title": "Hooters Happy Hour: Times, Specials and How to Check Yours",
+    "excerpt": "Hooters has no confirmed national happy hour. Many restaurants run one on weekdays, around 3 to 6 or 4 to 7 pm, with cheaper drinks and appetizers. Here is an example menu and how to check yours.",
+    "publishedAt": "2026-12-30T10:56:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/hooters-happy-hour.webp",
+      "alt": "Hooters happy hour at a glance: no national schedule, often weekdays 3 to 6 or 4 to 7 pm, drinks and appetizers vary by location"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-30T10:56:00"
+  },
+  {
+    "slug": "seasons-52-happy-hour",
+    "title": "Seasons 52 Happy Hour: Wine Bar Times and $8 Menu",
+    "excerpt": "Seasons 52 lists happy hour in the Wine Bar on Monday to Friday from 3 to 6 pm, with $8 wines by the glass and $8 small plates. Here is how it works and why you should confirm Friday.",
+    "publishedAt": "2026-12-30T10:54:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/seasons-52-happy-hour.webp",
+      "alt": "Seasons 52 happy hour at a glance: Wine Bar, Monday to Friday 3 to 6 pm, $8 wines by the glass and $8 small plates"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-30T10:54:00"
+  },
+  {
+    "slug": "north-italia-happy-hour",
+    "title": "North Italia Happy Hour: Times, Menu and Prices",
+    "excerpt": "North Italia happy hour runs Monday to Friday from 3 to 6 pm in the bar. A recent menu had $8 wine, $12 cocktails and small plates from $9. Here is what to order and what changes by city.",
+    "publishedAt": "2026-12-30T10:52:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/north-italia-happy-hour.webp",
+      "alt": "North Italia happy hour at a glance: Monday to Friday 3 to 6 pm in the bar, wine $8, cocktails $12, small plates from $9"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-30T10:52:00"
+  },
+  {
+    "slug": "hopdoddy-happy-hour",
+    "title": "Hopdoddy Happy Hour: Half-Off Drinks, Times and Locations",
+    "excerpt": "Hopdoddy Burger Bar takes half off cocktails, beer and wine from 3 to 6 pm, Monday to Thursday, for dine-in guests at many locations. Here is how it works and what differs by city.",
+    "publishedAt": "2026-12-30T10:50:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/hopdoddy-happy-hour.webp",
+      "alt": "Hopdoddy happy hour at a glance: half off cocktails, beer and wine, Monday to Thursday 3 to 6 pm, dine-in only"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-30T10:50:00"
+  },
+  {
+    "slug": "firebirds-happy-hour",
+    "title": "Firebirds Happy Hour: FIREBAR Times, Half-Price Drinks and Bar Bites",
+    "excerpt": "Firebirds Wood Fired Grill runs Half-Price Happy Hour on weekdays in the FIREBAR and on the patio. Hours differ by location, and bar bites start at about $5. Here is the menu and what to check.",
+    "publishedAt": "2026-12-30T10:40:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/firebirds-happy-hour.webp",
+      "alt": "Firebirds happy hour at a glance: Monday to Friday in the FIREBAR and patio, bar bites about $3 off, half-price happy hour"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-30T10:40:00"
+  },
+  {
+    "slug": "el-torito-happy-hour",
+    "title": "El Torito Happy Hour: Times, Cantina Menu and Prices From $4",
+    "excerpt": "El Torito happy hour is Monday to Friday from 3 to 7 pm in the Cantina, and until 9 pm at five California locations. Food and drinks run from $4 to $12. Here is the full menu.",
+    "publishedAt": "2026-12-30T10:30:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/el-torito-happy-hour.webp",
+      "alt": "El Torito happy hour at a glance: Monday to Friday 3 to 7 pm in the Cantina, until 9 pm at five locations, menu from $4 to $12"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-30T10:30:00"
+  },
+  {
+    "slug": "eddie-vs-happy-hour",
+    "title": "Eddie V's Happy Hour: V Lounge Times, Menu and What to Expect",
+    "excerpt": "Eddie V's happy hour is served in the V Lounge, often Sunday through Thursday from 4 to 6:30 pm. Here are the listed times, the kind of food and drinks to expect and how to check your restaurant's menu.",
+    "publishedAt": "2026-12-30T10:20:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/eddie-vs-happy-hour.webp",
+      "alt": "Eddie V's happy hour at a glance: V Lounge, often Sunday to Thursday 4 to 6:30 pm, small plates, wine and cocktails"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-30T10:20:00"
+  },
+  {
+    "slug": "chuys-happy-hour",
+    "title": "Chuy's Happy Hour: Times, Margarita Deals and the Nacho Car",
+    "excerpt": "Chuy's lists happy hour on weekdays from 3 to 6 pm, with hours that vary by location. Here is what is usually discounted, how the free Nacho Car works and what to ask before you go.",
+    "publishedAt": "2026-12-30T10:10:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/chuys-happy-hour.webp",
+      "alt": "Chuy's happy hour at a glance: weekdays 3 to 6 pm, margaritas and dips, free Nacho Car at some locations"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-30T10:10:00"
+  },
+  {
+    "slug": "perrys-steakhouse-happy-hour",
+    "title": "Perry's Steakhouse Happy Hour: Social Hour 79 Times, Menu and Prices",
+    "excerpt": "Perry's Steakhouse happy hour is called Social Hour 79. It runs Sunday to Friday from 4 to 6:30 pm in Bar 79, with seven bar bites, seven cocktails and seven wines at $9 each.",
+    "publishedAt": "2026-12-30T10:00:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/perrys-steakhouse-happy-hour.webp",
+      "alt": "Perry's Steakhouse happy hour, Social Hour 79: Sunday to Friday 4 to 6:30 pm, $9 bar bites, cocktails and wines in Bar 79"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-30T10:00:00"
+  },
+  {
     "slug": "sushi-happy-hour",
     "title": "Sushi Happy Hour: The Best Chain Times, Prices and Oyster Deals",
     "excerpt": "Sushi happy hour is one of the cheapest ways to eat good sushi. Here are the times and prices at RA Sushi, Kona Grill, Blue Sushi, Uchi, Benihana and Kabuki, plus what to know about oyster happy hours.",
@@ -384,7 +574,7 @@
     "title": "Happy Hour Guide: What It Is, Typical Times and Chain Restaurant Deals",
     "excerpt": "Happy hour is a set window, usually on weekday afternoons, when bars and restaurants discount drinks and small plates. Here is what it means, when it usually happens, how reverse happy hour works and what popular chains offer.",
     "publishedAt": "2026-12-25T11:00:00",
-    "readingMinutes": 6,
+    "readingMinutes": 7,
     "heroImage": {
       "src": "/img/uploads/2026/12/happy-hour-guide.webp",
       "alt": "Happy hour guide: typical weekday times of 3 to 6 or 4 to 7 pm, reverse happy hour late at night, and chain restaurant deals"
@@ -396,7 +586,7 @@
       "name": "Menu Moments",
       "avatar": null
     },
-    "updatedAt": "2026-12-29T12:00:00"
+    "updatedAt": "2026-12-30T12:00:00"
   },
   {
     "slug": "flemings-happy-hour",
@@ -4503,11 +4693,11 @@
   },
   {
     "slug": "ruths-chris-happy-hour",
-    "title": "Ruth’s Chris Happy Hour Specials – Delicious Appetizers & Drinks at Great Prices",
-    "excerpt": "Ruth's Chris happy hour, called Sizzle, Swizzle & Swirl, is usually served in the bar from 4 to 6 pm on weekdays, with some locations adding Sunday. Items start at about $8 to $11.",
+    "title": "Ruth's Chris Happy Hour: Times, Menu and Prices by Location",
+    "excerpt": "Ruth's Chris happy hour, called Sizzle, Swizzle & Swirl, is served in the bar, usually from 4 to 6 pm on weekdays. Some restaurants add Sunday, and a few do not offer it. See the times and prices.",
     "publishedAt": "2025-07-28T10:24:44",
-    "updatedAt": "2026-12-25T13:00:00",
-    "readingMinutes": 5,
+    "updatedAt": "2026-12-30T12:00:00",
+    "readingMinutes": 3,
     "heroImage": {
       "src": "/img/wp/8a4ef356de-ruths-chris-steak-house-charlotte.webp",
       "alt": "Photo of Ruth’s Chris Steak House entrance with visible signage, outdoor seating, and contemporary exterior design including wall lanterns and large windows."
@@ -5768,11 +5958,11 @@
   },
   {
     "slug": "buffalo-wild-wings-happy-hour-must-try-menu-items-and-deals",
-    "title": "Buffalo Wild Wings Happy Hour: Must-Try Menu Items and Deals",
-    "excerpt": "Buffalo Wild Wings happy hour typically runs on weekdays from 3 to 6 pm, with a late-night window at select locations. Drinks and shareables are discounted; wings usually are not.",
+    "title": "Buffalo Wild Wings Happy Hour: Times, Menu and Prices",
+    "excerpt": "Buffalo Wild Wings happy hour runs Monday to Friday from 3 to 6 pm at participating locations, dine-in only. Snacks start at $3 and beer at $4. Wings are not included, but Tuesday and Thursday have wing deals.",
     "publishedAt": "2025-07-08T09:00:18",
-    "updatedAt": "2026-12-25T13:00:00",
-    "readingMinutes": 6,
+    "updatedAt": "2026-12-30T12:00:00",
+    "readingMinutes": 3,
     "heroImage": {
       "src": "/img/wp/7a2a09d25a-buffalo-wild-wings-happy-hour.webp",
       "alt": "Nighttime view of Buffalo Wild Wings restaurant with illuminated signage, yellow buffalo logo, outdoor seating area, and an empty parking lot under a dark sky."
@@ -5826,10 +6016,10 @@
   {
     "slug": "applebees-happy-hour-menu-delights-times-and-specials-explained",
     "title": "Applebee’s Happy Hour: Menu Delights, Times, and Specials Explained",
-    "excerpt": "Applebee's happy hour usually runs from 3 to 6 pm and again from 9 pm to close, with half-price appetizers and drink specials at participating restaurants. Here are the times, deals and what to check first.",
+    "excerpt": "Applebee's happy hour is most often 3 to 6 pm and 9 pm to close, with half-price appetizers and drink specials, but each restaurant sets its own. Here are the times, deals and what to check first.",
     "publishedAt": "2025-07-08T08:47:15",
-    "updatedAt": "2026-12-25T13:00:00",
-    "readingMinutes": 8,
+    "updatedAt": "2026-12-30T12:00:00",
+    "readingMinutes": 7,
     "heroImage": {
       "src": "/img/wp/44f6d0cd5f-applebees-restaurant.webp",
       "alt": "Front exterior of Applebee’s restaurant with red brick facade, red apple logo signage, pink window awnings, and green benches beneath a cloudy sky."
