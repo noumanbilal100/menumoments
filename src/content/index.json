@@ -1,5 +1,195 @@
 [
   {
+    "slug": "mexican-restaurant-happy-hour",
+    "title": "Mexican Restaurant Happy Hour: Chains With Margarita and Taco Deals",
+    "excerpt": "Looking for a Mexican happy hour? Compare El Torito, Taco Cabana, Chuy's, Torchy's, Bartaco, On The Border and Abuelo's by time, day and price, from $2.50 margaritas to $4 street tacos.",
+    "publishedAt": "2026-12-31T10:09:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/mexican-restaurant-happy-hour.webp",
+      "alt": "Mexican happy hour at a glance: Taco Cabana $2.50 margaritas, El Torito from $4, Abuelo's $5 deals, Bartaco bites from $3"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-31T10:09:00"
+  },
+  {
+    "slug": "late-night-happy-hour",
+    "title": "Late Night Happy Hour: Restaurant Chains With Deals After 9 pm",
+    "excerpt": "A late night happy hour, or reverse happy hour, usually starts at 9 pm and runs to closing. Here are the chains that offer one, including Lazy Dog, RA Sushi, Dave & Buster's and Taco Cabana.",
+    "publishedAt": "2026-12-31T10:08:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/late-night-happy-hour.webp",
+      "alt": "Late night happy hour at a glance: usually from 9 pm, mostly Sunday to Thursday, at Lazy Dog, RA Sushi, Dave & Buster's and Taco Cabana"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-31T10:08:00"
+  },
+  {
+    "slug": "tap-42-happy-hour",
+    "title": "Tap 42 Happy Hour: Times, Drink Deals and Weekly Specials",
+    "excerpt": "Tap 42 happy hour is Monday to Friday from 3 to 6 pm at the bar, with $2 off craft beer, $3 off wine and craft cocktails, and $4 off spirits. Here are the details and other weekly deals.",
+    "publishedAt": "2026-12-31T10:07:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/tap-42-happy-hour.webp",
+      "alt": "Tap 42 happy hour at a glance: Monday to Friday 3 to 6 pm at the bar, $2 off beer, $3 off wine and cocktails, $4 off spirits"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-31T10:07:00"
+  },
+  {
+    "slug": "taco-cabana-happy-hour",
+    "title": "Taco Cabana Happy Hour: Double Happy Hour Times and Prices",
+    "excerpt": "Taco Cabana's Double Happy Hour runs Sunday to Thursday from 3 to 6 pm and again from 9 pm to 2 am, with $2.50 margaritas and $3 snacks at its Texas restaurants.",
+    "publishedAt": "2026-12-31T10:06:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/taco-cabana-happy-hour.webp",
+      "alt": "Taco Cabana Double Happy Hour at a glance: Sunday to Thursday, 3 to 6 pm and 9 pm to 2 am, $2.50 margaritas, $3 food"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-31T10:06:00"
+  },
+  {
+    "slug": "saltgrass-happy-hour",
+    "title": "Saltgrass Happy Hour: Times, Drink Prices and Appetizers",
+    "excerpt": "Saltgrass happy hour is usually Monday to Friday from 3 to 7 pm in the bar, called the No Bull Lounge. Beers start at $3, margaritas are $4 and appetizers start at $5.50.",
+    "publishedAt": "2026-12-31T10:05:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/saltgrass-happy-hour.webp",
+      "alt": "Saltgrass happy hour at a glance: Monday to Friday 3 to 7 pm in the bar, $3 domestic beer, $4 margaritas, appetizers from $5.50"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-31T10:05:00"
+  },
+  {
+    "slug": "ocean-prime-happy-hour",
+    "title": "Ocean Prime Happy Hour: Times and Deals by City",
+    "excerpt": "Ocean Prime happy hour is usually Monday to Friday from 4 to 6 pm in the lounge. The deal changes by city, from $5 off plates to half off. See times and prices for each.",
+    "publishedAt": "2026-12-31T10:04:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/ocean-prime-happy-hour.webp",
+      "alt": "Ocean Prime happy hour at a glance: usually weekdays 4 to 6 pm in the lounge, $5 off or half off depending on the city"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-31T10:04:00"
+  },
+  {
+    "slug": "gyu-kaku-happy-hour",
+    "title": "Gyu-Kaku Happy Hour: Times by Location, Menu and Prices",
+    "excerpt": "Gyu-Kaku happy hour is longer than most: many restaurants run it from opening until 5 or 6 pm and again late at night. Here are times by location and sample prices.",
+    "publishedAt": "2026-12-31T10:03:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/gyu-kaku-happy-hour.webp",
+      "alt": "Gyu-Kaku happy hour at a glance: often from opening to 6 pm and again from about 9 pm, about $1 to $2 off many dishes"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-31T10:03:00"
+  },
+  {
+    "slug": "chart-house-happy-hour",
+    "title": "Chart House Happy Hour: Times by Location, Menu and Prices",
+    "excerpt": "Chart House happy hour serves plates from $8 to $14, $9 cocktails and $8 wines, usually from about 4 pm on weekdays. Two Florida restaurants list it daily. See the times and full menu.",
+    "publishedAt": "2026-12-31T10:02:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/chart-house-happy-hour.webp",
+      "alt": "Chart House happy hour at a glance: usually Monday to Friday from 3 or 4 pm, plates $8 to $14, cocktails $9, wine from $8"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-31T10:02:00"
+  },
+  {
+    "slug": "bartaco-happy-hour",
+    "title": "Bartaco Happy Hour: High Tide Times, Menu and Prices",
+    "excerpt": "Bartaco's High Tide happy hour runs on weekdays from 3 to 6 pm at the bar, with a late-night session at many locations. Here are times by city, a sample menu and prices.",
+    "publishedAt": "2026-12-31T10:01:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/bartaco-happy-hour.webp",
+      "alt": "Bartaco High Tide happy hour at a glance: weekdays 3 to 6 pm at the bar, late-night session at many locations, small bites from $3"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-31T10:01:00"
+  },
+  {
+    "slug": "joey-happy-hour",
+    "title": "JOEY Happy Hour: Day and Late-Night Times at US Restaurants",
+    "excerpt": "JOEY restaurants offer two happy hours: one in the afternoon and one late at night, with items starting at $5. Here are the listed times for US locations and how to check yours.",
+    "publishedAt": "2026-12-31T10:00:00",
+    "readingMinutes": 3,
+    "heroImage": {
+      "src": "/img/uploads/2026/12/joey-happy-hour.webp",
+      "alt": "JOEY happy hour at a glance: afternoon and late-night sessions, items from $5, in the lounge, bar and patio"
+    },
+    "wpCategorySlugs": [
+      "food-reviews"
+    ],
+    "author": {
+      "name": "Menu Moments",
+      "avatar": null
+    },
+    "updatedAt": "2026-12-31T10:00:00"
+  },
+  {
     "slug": "weekend-happy-hour",
     "title": "Sunday and Saturday Happy Hour: Restaurants With Weekend Deals",
     "excerpt": "Most happy hours stop on Friday, but several chains run one on Saturday and Sunday too. Here are the restaurants with weekend happy hour, their times, and good picks for Thursday.",
@@ -586,7 +776,7 @@
       "name": "Menu Moments",
       "avatar": null
     },
-    "updatedAt": "2026-12-30T12:00:00"
+    "updatedAt": "2026-12-31T12:00:00"
   },
   {
     "slug": "flemings-happy-hour",
@@ -4674,11 +4864,11 @@
   },
   {
     "slug": "tgi-fridays-happy-hour-deals-unbeatable-prices-on-food-and-drinks",
-    "title": "TGI Fridays Happy Hour Deals: Unbeatable Prices on Food and Drinks",
-    "excerpt": "TGI Fridays happy hour commonly runs on weekdays from 3 to 6 pm and again from 9 pm to close, with discounted drinks and appetizers. Times and items vary by location.",
+    "title": "TGI Fridays Happy Hour: Times, Prices and What to Check",
+    "excerpt": "TGI Fridays happy hour is commonly 3 to 6 pm on weekdays and 9 pm to close, with many deals around $5. The chain is much smaller now, so check that your restaurant is open first.",
     "publishedAt": "2025-07-28T10:28:10",
-    "updatedAt": "2026-12-25T13:00:00",
-    "readingMinutes": 8,
+    "updatedAt": "2026-12-31T12:00:00",
+    "readingMinutes": 3,
     "heroImage": {
       "src": "/img/wp/e0206c67c5-tgi-fridays-happy-hour.webp",
       "alt": "Image showing the front of T.G.I. Friday’s restaurant with striped awnings, a large branded sign, nearby Riverside Outlet, and a pedestrian walking by under a clear sunny sky."
@@ -6072,11 +6262,11 @@
   },
   {
     "slug": "blue-sushi-happy-hour",
-    "title": "Discover Affordable Sushi and Drinks at Blue Sushi Sake Grill Happy Hour",
-    "excerpt": "Blue Sushi Sake Grill happy hour runs Monday to Saturday from 11 am to 6:30 pm and all day Sunday, according to the official site, with discounted rolls and drinks.",
+    "title": "Blue Sushi Happy Hour: Times, Menu and What to Order",
+    "excerpt": "Blue Sushi Sake Grill happy hour runs Monday to Saturday from 11 am to 6:30 pm and all day Sunday, with maki, share plates, sake and cocktails. See the menu and price examples.",
     "publishedAt": "2025-07-08T08:33:46",
-    "updatedAt": "2026-12-25T13:00:00",
-    "readingMinutes": 6,
+    "updatedAt": "2026-12-31T12:00:00",
+    "readingMinutes": 3,
     "heroImage": {
       "src": "/img/wp/36e5599136-blue-sushi-sake-grill-happy-hour.webp",
       "alt": "Street-level view of BLUE Sushi Sake Grill, a modern brick restaurant with large windows, outdoor seating with blue umbrellas, and a black metal fence along a tree-lined sidewalk."
@@ -6243,11 +6433,11 @@
   },
   {
     "slug": "outback-steakhouse-happy-hour-times-deals-and-menu-specials",
-    "title": "Outback Steakhouse Happy Hour: Best Deals, Menu Prices, and Timings",
-    "excerpt": "Outback Steakhouse happy hour usually runs on weekday afternoons until about 6 or 7 pm, with drink specials and sometimes discounted starters. Each Outback sets its own times.",
+    "title": "Outback Steakhouse Happy Hour: Times, Deals and Menu",
+    "excerpt": "Outback happy hour has no confirmed national schedule. Reports range from 3 to 6 pm to 5 to 7 pm on weekdays, with drink specials and half-price appetizers at some restaurants.",
     "publishedAt": "2025-07-07T13:57:54",
-    "updatedAt": "2026-12-25T13:00:00",
-    "readingMinutes": 5,
+    "updatedAt": "2026-12-31T12:00:00",
+    "readingMinutes": 3,
     "heroImage": {
       "src": "/img/wp/4cb7f48ab7-outback-steakhouse-hours-menu-1-2.webp",
       "alt": "Outback Steakhouse restaurant exterior glowing in sunset light, with its signature rustic architecture and welcoming atmosphere."
